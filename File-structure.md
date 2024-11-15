@@ -17,7 +17,7 @@ Created when running `create-group [term] [group]` ([usage](https://github.com/M
 - docker-compose.site.yml: the Docker Compose stack file containing the group's PostgreSQL and Gunicorn Docker containers.
 - instructions.md: instructions for each group to prepare their site for deployment with WDH.
 
-Created automatically by running `deploy prep` ([usage](https://github.com/Mase3206/web-dev-host/wiki/Commands#deploy-usage)):
+Created automatically by running `deploy prep` ([usage](https://github.com/Mase3206/web-dev-host/wiki/Commands#deploy-subcommands)):
 - .env: file containing environment variables used by the Docker Compose stack file. 
 - site/: folder containing the group's Django site source code cloned from GitHub (or another Git server). 
 
