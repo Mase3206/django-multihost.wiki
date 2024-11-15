@@ -1,16 +1,14 @@
-# File structure
-
 WDH expects files and folders to reside in very specific locations.
 
-## '/django/source'
+# '/django/source'
 
 The source code (this repo) should be cloned here.
 
-## '/django/term'
+# '/django/term'
 
 The home of all group folders for each term.
 
-### '/django/term/group'
+## '/django/term/group'
 
 Each group's folder containing the files necessary for the multi-site hosting via WDH to work.
 
@@ -23,6 +21,6 @@ Created automatically by running `deploy prep`:
 - .env: file containing environment variables used by the Docker Compose stack file. 
 - site/: folder containing the group's Django site source code cloned from GitHub (or another Git server). 
 
-#### '/django/term/group/site'
+### '/django/term/group/site'
 
 The folder containing each group's Django site source code cloned from GitHub (or another Git server). This folder must be here and have this name for `deploy` to work correctly.
