@@ -1,4 +1,4 @@
-These things may be new to some of you, so here's a brief explanation of what they are.
+Some of these technologies may be new to you, so here's a brief explanation of what they are.
 
 - Docker Compose - a way to declare Docker containers and their settings in a file
 - Docker Compose stack - all of the services in a Docker Compose file
