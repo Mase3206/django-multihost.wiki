@@ -6,9 +6,10 @@ Running `make install` creates a few symlinks to make running `deploy` and `crea
     - can only be executed by the class admin(s)
 
 
-## `deploy` Subcommands
+## `deploy`
 
-Subcommands that deal with a specific stack will automatically detect which stack files are in the current directory, only allowing stacks to be selected.
+> [!NOTE]
+> Subcommands that deal with a specific stack will automatically detect which stack files are in the current directory, only allowing stacks to be selected.
 
 - start: Starts the specified stack.
 - stop: Stops the specified stack.
@@ -20,7 +21,7 @@ Subcommands that deal with a specific stack will automatically detect which stac
 - log: Display log output of the stack or one of its services.
 
 
-## `create-group` usage
+## `create-group`
 
 `create-group` is a super simple helper script to create a group's folder and link the necessary files from /django/source to their folder. 
 
