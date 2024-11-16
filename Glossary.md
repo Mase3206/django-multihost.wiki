@@ -1,0 +1,2 @@
+- Docker Compose - a way to declare Docker containers and their settings in a file
+- Docker Compose stack - all of the services in a Docker Compose file
