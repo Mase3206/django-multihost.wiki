@@ -23,7 +23,7 @@ create-group fall24 "group{1..3}" # include quotation marks!
 ## Working with the shared Traefik stack
 
 1. `cd` to /django/source
-2. Run `deploy` ([usage](https://github.com/Mase3206/web-dev-host/wiki/Commands#deploy-subcommands)) in this folder. It should recognize the presence of 'docker-compose.traefik.yml' and let you interact with it.
+2. Run `deploy` ([usage](https://github.com/Mase3206/web-dev-host/wiki/Commands#deploy)) in this folder. It should recognize the presence of 'docker-compose.traefik.yml' and let you interact with it.
 
 
 # Groups
