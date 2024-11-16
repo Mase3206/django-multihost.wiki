@@ -1,0 +1,1 @@
+See a term you don't know? The [glossary](https://github.com/Mase3206/web-dev-host/wiki/Glossary) might.
