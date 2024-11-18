@@ -17,8 +17,10 @@ Running `make install` creates a few symlinks to make running `deploy` and `crea
 - build: Build the Docker image(s) used in the stack.
 - exec: Runs the specified command in the given stack and container.
 - manage: Run manage.py with the specified arguments.
-- prep: Prepare your group's folder for deployment.
 - log: Display log output of the stack or one of its services.
+- prep: Prepare your group's folder for deployment.
+> [!TIP]
+> `deploy prep` has additional options to pass the Git repo, group name, site name, and (if needed) the Django project folder name non-interactively. When used with `-y`, deploy prep will answer 'yes' to all prompts of confirmation, allowing for easy scripting.
 
 
 ## `create-group`
