@@ -52,7 +52,7 @@ Required arguments:
 #### exec
 
 > [!NOTE]
-> Stack must be running for this.
+> The stack must be running for this.
 
 **Required arguments:**
 - stack - name of the stack to build or pull.
@@ -65,7 +65,7 @@ Required arguments:
 #### manage
 
 > [!NOTE]
-> Stack must be running for this.
+> The stack must be running for this.
 
 **Required arguments:**
 - command - command within manage.py to run
