@@ -23,7 +23,6 @@ Running `make install` creates a few symlinks to make running `deploy` and `crea
 
 &nbsp;
 ### Container State
----
 
 #### start, stop
 
@@ -49,7 +48,6 @@ Required arguments:
 
 &nbsp;
 ### Command Execution
----
 
 #### exec
 
@@ -78,7 +76,6 @@ Required arguments:
 
 &nbsp;
 ### Miscellaneous Commands
----
 
 #### logs
 
