@@ -54,6 +54,15 @@ deploy start site
 deploy manage createsuperuser
 ```
 
+5. Once you make some changes remotely, you'll need to pull the updates to the server and restart the site.
+```bash
+# 'site' in this case is the folder containing your Git repo
+deploy git pull site
+
+# this 'site' is your Docker stack
+deploy restart site
+```
+
 ## Running commands
 
 If you just need to run commands with 'manage.py', use
