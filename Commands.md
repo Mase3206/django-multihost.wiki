@@ -24,7 +24,7 @@ Running `make install` creates a few symlinks to make running `deploy` and `crea
 &nbsp;
 ### Container State
 
-#### start, stop
+#### start, stop, restart
 
 Required arguments: 
 - stack - name of the stack to start. Autodetects which stacks are available by searching for all docker-compose.\[stackname].yml files in the current directory.
@@ -95,6 +95,24 @@ Required arguments:
 - -p \[project folder] - Name of the Django project folder, ex: django_project, dj. This is only needed if your Django project folder has a weird name.
 - -y - Answer yes to all confirmation prompts.
 
+
+&nbsp;
+### Git commands
+
+#### pull
+
+**Required argument:**
+- folder - the folder containing the cloned repository to pull. This can be a relative or absolute path.
+
+#### reset
+
+This runs `git reset --hard` on the given folder.
+
+> [!WARNING]
+> This will forcefully and irreversibly overwrite all local changes to this folder! You will need to confirm your intentions before the command will be run.
+
+**Required argument:**
+- folder - the folder containing the cloned repository to hard reset. This can be a relative or absolute path.
 
 &nbsp;
 ## create-group
