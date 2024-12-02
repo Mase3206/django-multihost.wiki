@@ -25,6 +25,14 @@ create-group fall24 "group{1..3}" # include quotation marks!
 1. `cd` to /django/source
 2. Run `deploy` ([usage](https://github.com/Mase3206/web-dev-host/wiki/Commands#deploy)) in this folder. It should recognize the presence of 'docker-compose.traefik.yml' and let you interact with it.
 
+## Updating
+
+If changes are made to this repo, you can quickly update the local clone with this command:
+
+```bash
+deploy git pull /django/source
+```
+
 
 # Groups
 
